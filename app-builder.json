@@ -1,0 +1,31 @@
+{
+  "package_name": "urc",
+  "version": "2.4.0",
+  "app_name": "URC Chat",
+  "bin_name": "urc",
+  "description": "Universal Relay Chat client for the CardputerZero",
+
+  "store": {
+    "summary": "Chat rooms and private messages on the URC relay server",
+    "description": "URC (Universal Relay Chat) is a small chat client built for the 320x170 screen and 46-key keyboard. Join rooms, send private messages, see unread counts per room, and get a sound and LED alert on new messages. Includes a settings menu (sound, backlight dimming, LED, language) and works with the same server as the URC clients for the original Cardputer, Cardputer ADV, PicoCalc and T-Deck. Needs Wi-Fi.",
+    "categories": ["Radio & Comms"],
+    "screenshots": ["screenshots/rooms.png", "screenshots/chat.png", "screenshots/settings.png"],
+    "icon": "packaging/icon.png",
+    "license": "MIT",
+    "source_repo": "https://github.com/rwr0N1N/urc-cpz",
+    "author": { "github": "rwr0N1N", "display_name": "rwr0N1N" },
+    "share_code": "URCC",
+    "permissions": {
+      "camera": false,
+      "microphone": false,
+      "imu": false,
+      "network": true,
+      "additional_hardware": false,
+      "background_service": false,
+      "external_display": false
+    },
+    "locales": {
+      "pt-PT": { "title": "URC Chat", "summary": "Salas e mensagens privadas no servidor de relay URC" }
+    }
+  }
+}
